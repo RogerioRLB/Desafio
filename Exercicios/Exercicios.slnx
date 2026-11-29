@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Calculadora/Calculadora.csproj" />
+  <Project Path="Dobro/Dobro.csproj" />
+  <Project Path="Loteria/Loteria.csproj" />
+  <Project Path="Media/Media.csproj" />
+  <Project Path="ParesImapres/ParesImapres.csproj" />
+  <Project Path="Posicoes/Posicoes.csproj" />
+  <Project Path="Vetor/Vetor.csproj" />
+  <Project Path="Vetor2/Vetor2.csproj" />
+</Solution>
