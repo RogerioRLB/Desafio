@@ -1,4 +1,6 @@
-﻿int[] num = new int[0];
+﻿Console.WriteLine("Poasições");
+
+int[] num = new int[0];
 int cont = 0;
 int quantidade = 0;
 int x = 0;
